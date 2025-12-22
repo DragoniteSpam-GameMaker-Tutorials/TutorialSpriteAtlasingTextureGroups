@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"pack_sprites_v3a",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"pack_sprites_v3a",
+  "parent":{
+    "name":"TutorialSpriteAtlasingTextureGroups",
+    "path":"TutorialSpriteAtlasingTextureGroups.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
