@@ -12,6 +12,7 @@
   "Folders":[],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
+    {"$GMIncludedFile":"","%Name":"atlas_info.json","CopyToMask":-1,"filePath":"datafiles","name":"atlas_info.json","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"atlas.png","CopyToMask":-1,"filePath":"datafiles","name":"atlas.png","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
   ],
   "isEcma":false,
